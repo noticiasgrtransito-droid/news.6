@@ -1,0 +1,1 @@
+CON_News_v4.0_PRO - upload to GitHub Pages root. Login: adm / adm. Edit assets/app_v4.js to add real feeds and DNIT list.
